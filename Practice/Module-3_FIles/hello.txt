@@ -1,8 +1,0 @@
-ID:1
-Name:Sanket
-------------------
-ID:2
-Name:Hitesh
-------------------
-ID:3
-Name:Ashok
